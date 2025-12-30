@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" href="./Assets/logo.png" />
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="headericons">
+        <i class="fa-brands fa-spotify spot"></i>
+      </div>
+      <div class="headericons"><i class="fa-solid fa-house house"></i></div>
+
+      <input
+        type="text "
+        placeholder="What do you want to play? "
+        class="searchbar"
+      />
+      <div class="headericons">
+        <i
+          class="fa-solid fa-magnifying-glass sear hide"
+          style="font-size: 1.5rem"
+        ></i>
+      </div>
+      <!-- <div class="desk"></div> -->
+      <button class="badge nav-item hide">Explore Premium</button>
+      <button class="badge nav-item dark-badge">
+        <i class="fa-solid fa-circle-down install"></i>Install App
+      </button>
+      <i class="fa-regular fa-bell bell"></i>
+      <div class="outer-logo"><div class="user-logo">D</div></div>
+    </div>
+    <div class="main">
+      <div class="sidebar">
+        <div class="library">
+          <div class="options">
+            <div class="lib-options">
+              <img src="./Assets/library_icon.png" />
+              <a href="#">Your library</a>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-plus"></i>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+          <div class="lib-box">
+            <div class="box">
+              <p class="box-p1">Create your first playlist</p>
+              <p class="box-p2">It's easy, we'll help you</p>
+              <button class="badge">Create playlist</button>
+            </div>
+            <div class="box box2">
+              <p class="box-p1 b2">Let's find some podcasts to follow</p>
+              <p class="box-p2 b3">We'll keep you updated on new episodes</p>
+              <button class="badge">Browse podcasts</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mainbox">
+        <div class="sticky-nav">
+          <div class="sticky-nav-icons">
+            <button class="badge a">All</button>
+            <button
+              class="badge a"
+              style="background-color: #232323; color: white"
+            >
+              Music
+            </button>
+            <button
+              class="badge a"
+              style="background-color: #232323; color: white"
+            >
+              Podcasts
+            </button>
+          </div>
+        </div>
+        <h2>India's Best</h2>
+        <div class="card-container">
+          <div class="card">
+            <img src="./Assets/card1img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card1img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card1img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card1img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card1img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+        </div>
+
+        <h2>Featured Charts</h2>
+        <div class="card-container">
+          <div class="card">
+            <img src="./Assets/card5img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card6img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card1img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card5img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card6img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+        </div>
+        <h2>Shows to try</h2>
+        <div class="card-container">
+          <div class="card">
+            <img src="./Assets/card2img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card3img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card4img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card3img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+          <div class="card">
+            <img src="./Assets/card4img.jpeg" class="card-img" />
+
+            <p class="card-info">Your daily updates of the most played...</p>
+          </div>
+        </div>
+        <div class="about">
+          <div class="same">
+            <p>Company</p>
+            <div class="notsame">
+              <p>About</p>
+              <p>Jobs</p>
+              <p>For the Record</p>
+            </div>
+          </div>
+          <div class="same">
+            <p>Communities</p>
+            <div class="notsame">
+              <p>For Artists</p>
+              <p>Developers</p>
+              <p>Advertising</p>
+              <p>Investors</p>
+              <p>Vendors</p>
+            </div>
+          </div>
+          <div class="same">
+            <p>Useful-links</p>
+            <div class="notsame">
+              <p>Support</p>
+              <p>Free Mobile App</p>
+            </div>
+          </div>
+          <div class="same">
+            <p>Spotify-Plans</p>
+            <div class="notsame">
+              <p>Premium Individual</p>
+              <p>Premium Duo</p>
+              <p>Premium family</p>
+              <p>Premium Student</p>
+            </div>
+          </div>
+          <div class="same diff">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+          </div>
+        </div>
+
+        <div class="line"></div>
+        <div class="footerinfo">
+          <p>Legal</p>
+          <p>Safety & Privacy Center</p>
+          <p>Privacy Policy</p>
+          <p>Cookies</p>
+          <p>About Ads</p>
+          <p>Accessibility</p>
+          <p class="noinfo">&copy; 2025 Spotify AB</p>
+        </div>
+
+        <div class="footer"></div>
+      </div>
+      <div class="musicplayer">
+        <div class="album hide">
+          <img src="./homework assests/album_picture.jpeg" class="album-img" />
+          <div class="album-info">
+            <p class="song-name">Daylight</p>
+            <p class="singer-name">David kushner</p>
+          </div>
+          <img src="./homework assests/album_icon1.png" class="album-icons" />
+          <img
+            src="./homework assests/album_icon2.png"
+            style="width: 1.5rem"
+            class="album-icons"
+          />
+        </div>
+        <div class="player">
+          <div class="player-controls">
+            <img src="./Assets/player_icon1.png" class="player-control-icon" />
+            <img src="./Assets/player_icon2.png" class="player-control-icon" />
+            <img
+              src="./Assets/player_icon3.png"
+              class="player-control-icon"
+              style="opacity: 1; height: 2rem"
+            />
+            <img src="./Assets/player_icon4.png" class="player-control-icon" />
+            <img src="./Assets/player_icon5.png" class="player-control-icon" />
+          </div>
+          <div class="playback-bar">
+            <span class="curr-time">00:00</span>
+            <input type="range" min="0" max="100" class="progress-bar" />
+            <span class="tot-time">3:33</span>
+          </div>
+        </div>
+        <div class="controls">
+          <img
+            src="./homework assests/controls_icon1.png"
+            class="control-icon hide"
+          />
+          <img
+            src="./homework assests/controld_icon2.png"
+            class="control-icon hide"
+          />
+          <img
+            src="./homework assests/controls_icon3.png "
+            class="control-icon hide"
+            style="height: 1rem; opacity: 0.7"
+          />
+          <img
+            src="./homework assests/controls_icon4.png"
+            class="control-icon hide"
+            style="height: 1rem; opacity: 0.7"
+          />
+          <img
+            src="./homework assests/controls_icon5.png"
+            class="control-icon"
+          />
+          <input type="range" min="0" max="100" class="bar" />
+          <i class="fa-solid fa-up-right-and-down-left-from-center resize"></i>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
